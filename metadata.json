@@ -1,0 +1,6 @@
+{
+  "name": "CrazyDiet",
+  "description": "A gorgeous health and diet optimizer powered by biometric logs and AI coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
